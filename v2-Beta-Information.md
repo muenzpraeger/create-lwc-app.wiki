@@ -1,5 +1,3 @@
-# v2 BETA Information
-
 ## create-lwc-app
 
 The overall experience `create-lwc-app` has been streamlined by providing
@@ -61,3 +59,7 @@ Depending on your bundler selection you'll find in the `scripts/` folder either 
 ### Resource folders
 
 In `lwc-services.config.js` you can configure which resources to copy over. In v2 the `to` parameter could be a file or directory. In v2 it must be a directory. For existing projects you've very likely to change `dist/resources` to `dist/`.
+
+## What does not work yet?
+
+Jest testing for TypeScript support. I switched back to the standard `@lwc/jest-*` packages, and have to PR a new fix for them.
