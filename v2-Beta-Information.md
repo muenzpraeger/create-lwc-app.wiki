@@ -1,3 +1,6 @@
+*IF you find issues, please open an issue here (or ping me via your preferred channel)! Thanks so much!*
+
+
 ## create-lwc-app
 
 The overall experience `create-lwc-app` has been streamlined by providing
