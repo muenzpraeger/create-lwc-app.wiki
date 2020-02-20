@@ -32,6 +32,23 @@ By using new CLI parameters you can skip the whole wizard experience.
 -   `-t | --t` - set the app type. Values are `standard` | `pwa`
 -   `-o | --o` - set the options (if you want to override the defaults). Values are `rollup|yarn|express|typescript`
 
+*Examples*
+
+```zsh
+# Run installation with wizard
+npx create-lwc-app@beta my-app
+```
+
+```zsh
+# Run silent installation with defaults
+npx create-lwc-app@beta my-app --silent
+```
+
+```zsh
+# Run installation with custom settings
+npx create-lwc-app@beta my-app --silent -t pwa -o typescript,rollup
+```
+
 ## lwc-services
 
 The functionality of `lwc-services` hasn't changed. Although there are some breaking changes between v1 and v2. For new projects it's not relevant, for projects that you want to migrate you've to make some minor adjustments.
