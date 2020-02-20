@@ -53,6 +53,9 @@ npx create-lwc-app@beta my-app --silent -t pwa -o typescript,rollup
 
 The functionality of `lwc-services` hasn't changed. Although there are some breaking changes between v1 and v2. For new projects it's not relevant, for projects that you want to migrate you've to make some minor adjustments.
 
+### `lwc-services` is now a `devDependency`
+As the title says - it got moved from being a `dependency` to a `devDependency`.
+
 ### No more `serve` command
 
 The command `lwc-services serve` has been removed. The `serve` script in `package.json` still has that command, but just fires up a standard Express config in `node scripts/server.js`.
