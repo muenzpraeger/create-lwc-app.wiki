@@ -179,6 +179,8 @@ If you need Babel to compile modern JavaScript into older JavaScript for legacy 
 
 If you need TypeScript to compile TypeScript into JavaScript, then you can either use the `babel-loader` with [`@babel/preset-typescript`](https://babeljs.io/docs/en/babel-preset-typescript) or the [`ts-loader`](https://webpack.js.org/guides/typescript/).
 
+If you are using 
+
 #### Run Webpack
 
 Once you have Webpack installed and configured, you can run it.
@@ -196,3 +198,7 @@ webpack-dev-server
 ```
 
 If your Webpack config file is not `webpack.config.js`, then you will need to run these commands with `--config ./path/to/webpack.config.js`.
+
+# rollup-plugin-lwc-typescript
+
+If you are using this project, you can switch to a solution using `@babel/core` and `@babel/plugin-transform-typescript`. See [the source code](https://github.com/muenzpraeger/create-lwc-app/blob/46044a215e0eeee04c6f96bfc5c33fae830bd26a/packages/rollup-plugin-lwc-typescript/src/index.js) for details.
