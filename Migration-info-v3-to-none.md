@@ -26,7 +26,7 @@ If your Jest config file is not `jest.config.js`, then you will need to run `jes
 
 ### `lwc-services build` and `lwc-services watch`
 
-_This part of the guide assumes you are using Webpack, not Rollup._
+_This part of the guide assumes you are using Webpack. If you're using Rollup, refer to [the official LWC Rollup documentation](https://lwc.dev/guide/install#via-rollup)._
 
 These commands can be replaced with Webpack itself. To do so, there is a bit of configuration required.
 
