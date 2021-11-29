@@ -67,6 +67,7 @@ module.exports = {
     path.join(__dirname, './src/client/index.js')
   ],
   mode,
+  devtool: mode === 'development' && 'source-map',
   output: {
     path: path.join(__dirname, './dist'),
     filename: 'app.js',
