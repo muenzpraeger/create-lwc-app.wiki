@@ -191,13 +191,13 @@ Once you have Webpack installed and configured, you can run it.
 Instead of `lwc-services build`, run:
 
 ```sh
-webpack
+NODE_ENV=production webpack
 ```
 
 And instead of `lwc-services watch`, run:
 
 ```sh
-webpack-dev-server
+NODE_ENV=development webpack-dev-server
 ```
 
 If your Webpack config file is not `webpack.config.js`, then you will need to run these commands with `--config ./path/to/webpack.config.js`.
