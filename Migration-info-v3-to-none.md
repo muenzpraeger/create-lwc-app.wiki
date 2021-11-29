@@ -179,8 +179,6 @@ If you need Babel to compile modern JavaScript into older JavaScript for legacy 
 
 If you need TypeScript to compile TypeScript into JavaScript, then you can either use the `babel-loader` with [`@babel/preset-typescript`](https://babeljs.io/docs/en/babel-preset-typescript) or the [`ts-loader`](https://webpack.js.org/guides/typescript/).
 
-If you are using 
-
 #### Run Webpack
 
 Once you have Webpack installed and configured, you can run it.
