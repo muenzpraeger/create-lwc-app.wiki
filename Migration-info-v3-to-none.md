@@ -4,15 +4,17 @@ Because `lwc-services` is deprecated, if you want to migrate away from it, there
 
 First, make sure you are running `lwc-services` v3. If you are on v1 or v2, follow the other migration guides to update.
 
-Because `lwc-services` is effectively a thin wrapper around Webpack and Jest, the goal at the end of the migration is to use pure Webpack / pure Jest.
+Because `lwc-services` is effectively a thin wrapper around Webpack/Rollup and Jest, the goal at the end of the migration is to use pure Webpack/Rollup and pure Jest.
 
 ### `lwc-services test:unit`
 
-This command is a thin wrapper around Jest. You should be able to run:
+This command is a thin wrapper around Jest and [@lwc/jest-preset](https://www.npmjs.com/package/@lwc/jest-preset). You should be able to run:
 
 ```sh
-npm install --save-dev jest@^26
+npm install --save-dev jest@^26 @lwc/jest-preset@^11
 ```
+
+Then, you will need to modify `jest.config.js` as described in [the @lwc/jest-preset documentation](https://www.npmjs.com/package/@lwc/jest-preset).
 
 And then instead of `lwc-services test:unit`, use:
 
