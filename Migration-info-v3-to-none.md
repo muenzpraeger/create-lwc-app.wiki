@@ -16,6 +16,19 @@ npm install --save-dev jest@^26 @lwc/jest-preset@^11
 
 Then, you will need to modify `jest.config.js` as described in [the @lwc/jest-preset documentation](https://www.npmjs.com/package/@lwc/jest-preset).
 
+Most likely, you will need to remove references to `lwc-services` from `jest.config.js`, and add something like:
+
+```js
+// jest.config.js
+module.exports = {
+  preset: '@lwc/jest-preset',
+  moduleNameMapper: {
+    '^(my-namespace)/(.+)$': '<rootDir>/path/to/my/modules/$1/$2/$2'
+  },
+  /* ... */
+}
+```
+
 And then instead of `lwc-services test:unit`, use:
 
 ```sh
