@@ -155,7 +155,7 @@ Not every Webpack configuration/plugin requires an absolute path, but many of th
 
 Here is a full list of the available options in `lwc-services.config.js` and how to migrate them:
 
-- `builDir` – default directory for the build output
+- `buildDir` – default directory for the build output
   - Equivalent to Webpack `output.path`
 - `bundler` – bundler to use (Webpack or Rollup)
   - This guide assumes you are using Webpack. For Rollup, see [`lwc-barebone`](https://github.com/nolanlawson/lwc-barebone) for a sample LWC+Rollup app.
